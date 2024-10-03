@@ -1,7 +1,7 @@
 \m5_TLV_version 1d: tl-x.org
 \m5
    use(m5-1.0)
-   var(target, ASIC)   /// Note, the FPGA CI flow will set this to FPGA.
+   var(target, ASIC)    /// Note, the FPGA CI flow will set this to FPGA.
 \SV
 /*
  * Copyright (c) 2023 Your Name
